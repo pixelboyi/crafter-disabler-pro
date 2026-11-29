@@ -3,16 +3,13 @@
   "id": "crafterslotdisabler",
   "version": "1.0.0",
   "name": "Crafter Slot Disabler",
-  "description": "Adds Fill/Clear buttons to the Crafter GUI to disable all slots at once.",
+  "description": "Press U to disable all Crafter slots, B to re-enable them.",
   "authors": ["You"],
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
     "client": ["com.crafterautofill.CrafterSlotDisablerMod"]
   },
-  "mixins": [
-    "crafterslotdisabler.mixins.json"
-  ],
   "depends": {
     "fabricloader": ">=0.16.0",
     "fabric-api": "*",
