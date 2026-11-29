@@ -1,6 +1,5 @@
 plugins {
     id 'fabric-loom' version '1.9.2'
-    id 'maven-publish'
 }
 
 version = '1.0.0'
@@ -11,7 +10,6 @@ base {
 }
 
 repositories {
-    mavenCentral()
     maven { url 'https://maven.fabricmc.net/' }
 }
 
@@ -22,5 +20,5 @@ dependencies {
     modImplementation "net.fabricmc.fabric-api:fabric-api:0.161.0+26.2"
 }
 
-java {
-    sourceCompatibility =
+sourceCompatibility = JavaVersion.VERSION_21
+targetCompatibility = JavaVersion.VERSION_21
