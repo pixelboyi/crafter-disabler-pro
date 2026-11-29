@@ -5,6 +5,8 @@
   "client": [
     "CrafterScreenMixin"
   ],
+  "mixins": [],
+  "server": [],
   "injectors": {
     "defaultRequire": 1
   }
